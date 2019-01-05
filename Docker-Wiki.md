@@ -1,4 +1,4 @@
-# # Generating dockerfile form image
+# # Generating dockerfile from image
 `docker pull <IMAGE_TAG_OR_ID>`
 
 `docker images`
